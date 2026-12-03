@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same Money, Better Results</title>
+<meta name="description" content="Canadian cities already pay for homelessness. Here is what the fix costs instead, with every number sourced.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+
+<header class="hero">
+  <p class="kicker">A plain-numbers case for Canadian cities</p>
+  <h1>Same money, <span>better results.</span></h1>
+  <p class="lede">We already pay for homelessness: in emergency rooms, ambulances, police calls, jail cells and shelter beds. Housing people with support costs about the same, and for the people who cost the system the most, it costs less. This page shows the math, with a source for every number, so you can check it yourself.</p>
+  <nav class="jump">
+    <a href="#calc">The calculator</a>
+    <a href="#evidence">The evidence</a>
+    <a href="#neighbours">"Not next to me"</a>
+    <a href="#limits">Honest limits</a>
+    <a href="#act">Send it to your rep</a>
+  </nav>
+</header>
+
+<section id="calc" class="card">
+  <h2>What your city pays now vs. what the fix costs</h2>
+  <p class="note">Edmonton's numbers are filled in. Change any box to fit your city. Nothing you type leaves this page.</p>
+
+  <div class="grid">
+    <label>People experiencing homelessness
+      <input id="n" type="number" min="0" step="100" value="4000">
+      <small>Edmonton: Homeward Trust's list swung from about 2,700 to 4,700 during 2024. <a href="#s1">[1]</a></small>
+    </label>
+    <label>What one person costs the system each year while homeless ($)
+      <input id="now" type="number" min="0" step="1000" value="45565">
+      <small>Conservative: Winnipeg, the lowest big-city figure in the national study. Vancouver was $53,144, Toronto $58,972. <a href="#s2">[2]</a></small>
+    </label>
+    <label>Share with high needs (%)
+      <input id="hi" type="number" min="0" max="100" step="5" value="33">
+      <small>Our assumption. High-needs people get a full support team; the rest get a case worker.</small>
+    </label>
+    <label>Housing First cost per year, high needs ($)
+      <input id="cHi" type="number" min="0" step="500" value="22257">
+      <small>At Home/Chez Soi average. <a href="#s3">[3]</a></small>
+    </label>
+    <label>Housing First cost per year, moderate needs ($)
+      <input id="cMod" type="number" min="0" step="500" value="14177">
+      <small>At Home/Chez Soi average. <a href="#s3">[3]</a></small>
+    </label>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="r"><span class="lbl">We spend now, every year</span><span class="big" id="oNow">—</span></div>
+    <div class="r"><span class="lbl">Housing First would cost, every year</span><span class="big" id="oHF">—</span></div>
+    <div class="r good"><span class="lbl">Comes back in lower ER, police, jail and shelter costs</span><span class="big" id="oBack">—</span></div>
+    <div class="r"><span class="lbl">Real new cost after savings</span><span class="big" id="oNet">—</span></div>
+  </div>
+  <p class="note">"Comes back" uses the study's measured returns: every $10 spent on high-needs people saved $9.60, and every $10 on moderate-needs people saved $3.42. <a href="#s4">[4]</a> For the top 10% of service users, $10 saved $21.72. <a href="#s5">[5]</a></p>
+  <noscript><p class="note">The calculator needs JavaScript. Short version for Edmonton: about $182M a year spent now on 4,000 people; Housing First for all of them costs about $67M a year, and roughly $41M of that comes back in savings.</p></noscript>
+</section>
+
+<section id="evidence" class="card">
+  <h2>The evidence</h2>
+  <div class="ev">
+    <h3>Canada tested it, with 2,000 people</h3>
+    <p>At Home/Chez Soi ran in five Canadian cities and is the world's largest trial of Housing First: give people a home first, with support, and no "get sober first" conditions. People housed this way got housed faster and stayed housed at much higher rates than people in the usual system. <a href="#s3">[3]</a></p>
+  </div>
+  <div class="ev">
+    <h3>Edmonton already did it once</h3>
+    <p>Using Housing First, Edmonton cut its homeless population roughly in half over a decade, down to 1,504 people by 2019, before the pandemic reversed it. <a href="#s6">[6]</a> This isn't a theory imported from somewhere else. It's what this city did when it funded the work.</p>
+  </div>
+  <div class="ev">
+    <h3>Houston, Texas: not a soft-on-anything town</h3>
+    <p>Houston went all in on Housing First in 2011 and cut its homeless count by more than half. <a href="#s7">[7]</a> When it reduced shelter capacity in 2024, street homelessness rose again the next year. The lesson cuts both ways: it works while you keep funding the flow into housing. <a href="#s8">[8]</a></p>
+  </div>
+  <div class="ev">
+    <h3>Finland: the national version</h3>
+    <p>Finland made Housing First national policy in 2008. Its government says it saves about $21K for each person housed. <a href="#s9">[9]</a> Homelessness fell eleven years running, then rose again in 2025 after cuts to housing and income support. <a href="#s10">[10]</a> Same lesson as Houston.</p>
+  </div>
+</section>
+
+<section id="neighbours" class="card">
+  <h2>"Fine, but not next to me"</h2>
+  <p class="pull">Worried about who moves in next door? Nobody gets clustered: one or two homes per building, each with a support worker you can call, clear rules that end a placement if neighbours are harmed, and crime is still dealt with as crime.</p>
+  <p class="pull">Same rules for everyone, no exceptions, and we publish the numbers so you can check.</p>
+  <h3>What the research says about neighbourhoods</h3>
+  <ul>
+    <li><b>Property values:</b> a 2019 study of 13 B.C. supportive housing sites found nearby values kept pace with or beat the local market at 10 sites, and weren't notably different at the other 3. <a href="#s11">[11]</a></li>
+    <li><b>Toronto:</b> a study of two supportive buildings found no significant effect on nearby property values or crime. Only 2 of 54 neighbours interviewed said the building had hurt the community. <a href="#s12">[12]</a></li>
+    <li><b>Size matters:</b> in New York, modest-sized supportive housing had small positive effects on nearby values, and those benefits shrink as buildings get bigger. <a href="#s13">[13]</a> That's why this plan uses scattered apartments and small buildings, not big ones.</li>
+  </ul>
+</section>
+
+<section id="limits" class="card">
+  <h2>Honest limits</h2>
+  <ul>
+    <li><b>It's not free.</b> For moderate-needs people, savings cover about a third of the cost. The strong "pays for itself" case is for high-needs people. The calculator shows both.</li>
+    <li><b>The cost numbers are from a 2009–2013 study.</b> Both sides of the ledger have risen with inflation since, so the comparison still holds, but update the boxes if your city has newer figures.</li>
+    <li><b>Funding has to keep flowing.</b> Canada's Parliamentary Budget Officer found that halving chronic homelessness would take about $3.5 billion more per year under current program designs. <a href="#s14">[14]</a> Houston and Finland both slipped when funding dropped.</li>
+    <li><b>Housing doesn't cure addiction.</b> It gives treatment a stable address to work from. Serious addiction still needs treatment beds.</li>
+    <li><b>Counts are messy.</b> Edmonton's list counts people using services, and the province has disputed it. <a href="#s15">[15]</a> Use a range, not one number.</li>
+  </ul>
+</section>
+
+<section id="act" class="card">
+  <h2>Send it to your rep</h2>
+  <p>Copy this, change what you like, and send it. It's yours.</p>
+  <textarea id="letter" rows="11" readonly>Hello,
+
+I live in your riding. We already pay for homelessness through emergency rooms, police, courts and shelters. Canada's own At Home/Chez Soi trial showed Housing First gets people housed and keeps them housed, and for the highest-need people, every $10 spent saved $21.72 in other public costs.
+
+Edmonton cut homelessness in half this way once. I'm asking you to fund it again: scattered homes with support workers, clear rules, and published results.
+
+Same money, better results.
+
+Thank you,
+[Your name]</textarea>
+  <p class="links">Find your rep:
+    <a href="https://www.ourcommons.ca/members/en" rel="noopener noreferrer">MP (federal)</a> ·
+    <a href="https://www.assembly.ab.ca/members/members-of-the-legislative-assembly" rel="noopener noreferrer">MLA (Alberta)</a> ·
+    <a href="https://www.edmonton.ca/city_government/city_organization/city-councillors" rel="noopener noreferrer">Councillor (Edmonton)</a>
+  </p>
+</section>
+
+<section id="sources" class="card small">
+  <h2>Sources</h2>
+  <ol>
+    <li id="s1">CTV News, July 2024, and CBC News, Oct. 2024, reporting Homeward Trust's By Name List (2,728 in Jan. 2024; 4,697 in Sept. 2024). <a href="https://www.cbc.ca/1.7368114" rel="noopener noreferrer">CBC</a></li>
+    <li id="s2">Latimer et al., "Costs of services for homeless people with mental illness in 5 Canadian cities," CMAJ Open, 2017. <a href="https://cmajopen.ca/node/77401" rel="noopener noreferrer">cmajopen.ca</a></li>
+    <li id="s3">Mental Health Commission of Canada, At Home/Chez Soi Final Report (2014). <a href="https://mentalhealthcommission.ca/wp-content/uploads/2021/09/At2520Home2520Final2520Report2520-2520Main2520Messages2520-2520ENG_0.pdf" rel="noopener noreferrer">Main messages (PDF)</a></li>
+    <li id="s4">Mental Health Commission of Canada, "Ending homelessness among people with mental illness using a Housing First approach is sustainable." <a href="https://mentalhealthcommission.ca/communiques/23065-ending-homelessness-among-people-with-mental-illness-using-a-housing-first-approach-is-sustainable" rel="noopener noreferrer">mentalhealthcommission.ca</a></li>
+    <li id="s5">Employment and Social Development Canada, April 8, 2014. <a href="https://www.canada.ca/en/news/archive/2014/04/minister-bergen-applauds-world-leading-homelessness-study-officially-launches-housing-first-approach-canada.html" rel="noopener noreferrer">canada.ca</a></li>
+    <li id="s6">CTV News Edmonton, "Potential lessons for Edmonton in Houston's success." <a href="https://www.ctvnews.ca/edmonton/article/potential-lessons-for-edmonton-in-houstons-success-in-reducing-homeless-population-by-61" rel="noopener noreferrer">ctvnews.ca</a></li>
+    <li id="s7">Defender Network, 2025, citing the Coalition for the Homeless of Houston/Harris County. <a href="https://defendernetwork.com/news/houston-homeless-count-2025/" rel="noopener noreferrer">defendernetwork.com</a></li>
+    <li id="s8">Coalition for the Homeless, 2025 Point-in-Time Count. <a href="https://www.cfthhouston.org/2025-pit-results" rel="noopener noreferrer">cfthhouston.org</a></li>
+    <li id="s9">CBC News, interview with Juha Kaakinen, architect of Finland's Housing First program. <a href="https://www.cbc.ca/1.6728398" rel="noopener noreferrer">cbc.ca</a></li>
+    <li id="s10">Wikipedia, "Homelessness in Finland" (citing Y-Foundation). <a href="https://en.wikipedia.org/wiki/Homelessness_in_Finland" rel="noopener noreferrer">wikipedia.org</a></li>
+    <li id="s11">B.C. Housing research summarized in "Community Benefits of Supportive Housing." <a href="https://www.toronto.ca/wp-content/uploads/2020/06/8fa9-BC-Community-Benefits-Supportive-Housing.pdf" rel="noopener noreferrer">toronto.ca (PDF)</a></li>
+    <li id="s12">Wellesley Institute, "We Are Neighbours," 2008. <a href="https://shnny.org/research/supportive-housing-in-toronto" rel="noopener noreferrer">summary</a></li>
+    <li id="s13">NYU Furman Center, "The Impact of Supportive Housing on Surrounding Neighborhoods." <a href="https://wagner.nyu.edu/node/1663" rel="noopener noreferrer">nyu.edu</a></li>
+    <li id="s14">Parliamentary Budget Officer, federal homelessness programs report, 2024. <a href="https://publications.gc.ca/collections/collection_2024/dpb-pbo/YN5-281-2024-eng.pdf" rel="noopener noreferrer">publications.gc.ca (PDF)</a></li>
+    <li id="s15">Western Standard, 2024, quoting Alberta Seniors, Community and Social Services. <a href="https://www.westernstandard.news/alberta/advocacy-group-says-edmontons-homeless-population-reached-4011-people-in-july/58062" rel="noopener noreferrer">westernstandard.news</a></li>
+  </ol>
+</section>
+
+<footer>
+  <p>No ads. No tracking. No cookies. Nothing you type is stored or sent anywhere.</p>
+  <p>Open source. Copy it for your city. Draft version, December 2026.</p>
+</footer>
+
+</main>
+<script src="calc.js"></script>
+</body>
+</html>
